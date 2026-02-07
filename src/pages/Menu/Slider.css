@@ -1,0 +1,26 @@
+/* slider.css */
+/* Style pour les flèches de navigation */
+.slick-prev,
+.slick-next {
+  background-color: #616161; /* Couleur de fond des flèches */
+  color:  rgb(7, 6, 6); /* Couleur du texte des flèches */
+  border-radius: 50%; /* Bordure arrondie */
+  border-color: black;
+}
+
+/* Style au survol des flèches */
+.slick-prev:hover,
+.slick-next:hover {
+  background-color: #181414; /* Nouvelle couleur de fond au survol */
+  color: rgb(12, 11, 11); /* Nouvelle couleur du texte au survol */
+  
+}
+.slick-prev:not(:hover),
+.slick-next:not(:hover) {
+  background-color: #2c2929; /* Nouvelle couleur de fond au survol */
+  color: #222; /* Couleur du texte lorsque la souris est à l'extérieur */
+}
+
+.slider-container {
+  width: 104%; /* Changer cette valeur pour ajuster la largeur du slider */
+}
